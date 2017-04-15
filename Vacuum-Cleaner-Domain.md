@@ -40,7 +40,7 @@ The following agents are provided:
 
 ## Vacuum Cleaner (turnable)
 
-<img src="https://raw.githubusercontent.com/santiontanon/LfODSRepository/master/domains/VacuumCleaner/screenshots/VacuumCleaner-Turning" alt="Vacuum Cleaner turning" width="640"/>
+<img src="https://raw.githubusercontent.com/santiontanon/LfODSRepository/master/domains/VacuumCleaner/screenshots/VacuumCleaner-Turning.png" alt="Vacuum Cleaner turning" width="640"/>
 
 In this setting, the vacuum cleaner can rotate at arbitrary angles, and simulation is thus continuous. Perception is still made out of the same 8 variables, but this time the 4 rays represent left/right/up/down relative to the current rotation of the robot.
 
