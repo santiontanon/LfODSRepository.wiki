@@ -40,7 +40,7 @@ The following agents are provided:
 
 ## Vacuum Cleaner (turnable)
 
-<img src="https://raw.githubusercontent.com/santiontanon/LfODSRepository/master/domains/VacuumCleaner/screenshots/VacuumCleaner-Turnable.png" alt="Vacuum Cleaner discrete" width="640"/>
+<img src="https://raw.githubusercontent.com/santiontanon/LfODSRepository/master/domains/VacuumCleaner/screenshots/VacuumCleaner-turnable.png" alt="Vacuum Cleaner turnable" width="640"/>
 
 In this setting, the vacuum cleaner can rotate at arbitrary angles, and simulation is thus continuous. Perception is still made out of the same 8 variables, but this time the 4 rays represent left/right/up/down relative to the current rotation of the robot.
 
@@ -52,7 +52,7 @@ The following agents are provided:
 
 ## Vacuum Cleaner (force)
 
-<img src="https://raw.githubusercontent.com/santiontanon/LfODSRepository/master/domains/VacuumCleaner/screenshots/VacuumCleaner-Force.png" alt="Vacuum Cleaner discrete" width="640"/>
+<img src="https://raw.githubusercontent.com/santiontanon/LfODSRepository/master/domains/VacuumCleaner/screenshots/VacuumCleaner-Force.png" alt="Vacuum Cleaner force" width="640"/>
 
 In this setting, the vacuum cleaner is controlled by setting the rotation speeds of its two wheels. Perception this time consists of 4 continuous and 4 discrete variables (one continuous variable per direction indicating the distance of the first object that can be seen in that direction, and one discrete variable indicating if the first thing we see is an obstacle or dirt).
 
